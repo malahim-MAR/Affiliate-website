@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Product – Pure Elegance</title>
+
+<style>
+:root{--bg:#fff;--surf:#fff;--ink:#12261e;--mute:#5b6b63;--line:#e6ebe8;--amz:#ff9900;--wal:#0071dc;--hl:#f4f7f5;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","DM Sans",sans-serif;line-height:1.1;margin:0;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--amz);outline-offset:2px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 20px}
+.ann{background:var(--hl);border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.ann .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.sc{box-shadow:0 6px 20px rgba(18,38,30,.08)}
+header .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{margin-right:auto;padding:10px}
+.logo img{width:100px;padding:12px}
+nav{display:flex;gap:22px;font-weight:500;font-size:15px}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:2px;background:var(--wal);transform:scaleX(0);transition:transform .25s}
+nav a:hover::after,nav a.on::after{transform:scaleX(1)}
+nav a:hover{color:var(--wal)}
+.search{display:flex;border:1.5px solid var(--ink);border-radius:99px;overflow:hidden}
+.search input{border:0;background:transparent;color:inherit;padding:8px 14px;width:150px;font:inherit;font-size:14px}
+.search button{border:0;background:var(--ink);color:var(--bg);padding:0 14px;cursor:pointer;font-weight:700}
+.crumbs{padding:18px 0 0;font-size:14px;color:var(--mute)}
+.crumbs a:hover{color:var(--wal)}
+.crumbs span{margin:0 6px}
+.tag{position:absolute;top:10px;left:10px;z-index:2;font:700 12px "DM Sans",sans-serif;padding:4px 10px;border-radius:99px;color:#fff}
+.tag.A{background:#232f3e}.tag.W{background:var(--wal)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,38,30,.12);border-color:#c9d6cf}
+.pic{aspect-ratio:1/.82;display:grid;place-items:center;font-size:64px;position:relative;overflow:hidden}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px;background:#f6f8f7;transition:transform .5s}
+.card:hover .pic img{transform:scale(1.07)}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font-size:16px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto}
+.price{font:800 20px "Bricolage Grotesque",sans-serif}
+.stars{color:var(--amz);font-size:13px;letter-spacing:1px}
+.stars span{color:var(--mute);letter-spacing:0;margin-left:4px}
+.buy{display:block;text-align:center;padding:10px;border-radius:10px;font-weight:700;font-size:14px;color:#fff;transition:transform .2s,filter .2s}
+.buy.A{background:#e47911}.buy.W{background:var(--wal)}
+.buy:hover{filter:brightness(1.1);transform:translateY(-2px)}
+footer{padding:60px 0 12px;color:var(--mute);font-size:13px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer p{margin:0;max-width:64ch}
+.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px;padding-bottom:24px;border-bottom:1px solid var(--line);width:100%}
+.fcols h4{margin:0 0 10px;color:var(--ink);font-size:14px}
+.fcols a{display:block;margin:6px 0}
+.fcols a:hover{color:var(--wal)}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;width:100%}
+.bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--wal);z-index:30}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.rv{opacity:0}.rv.in{opacity:1;animation:up .6s cubic-bezier(.2,.7,.2,1) var(--d,0s) backwards}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1}}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.fcols{grid-template-columns:1fr}nav{display:none}}
+@media (max-width:560px){.search{display:none}.grid{gap:10px}.pic{font-size:48px}}
+
+.prod{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:24px 0 48px;align-items:start}
+.gal{border:1px solid var(--line);border-radius:24px;aspect-ratio:1;display:grid;place-items:center;font-size:160px;position:relative;overflow:hidden;position:sticky;top:84px}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:24px;background:#f6f8f7}
+.info{display:flex;flex-direction:column;gap:16px}
+.info h1{font-size:clamp(28px,3.6vw,44px);font-weight:800}
+.badge{align-self:flex-start;color:#fff;font:700 12px "DM Sans",sans-serif;padding:5px 12px;border-radius:99px}
+.badge.A{background:#232f3e}.badge.W{background:var(--wal)}
+.big{font:800 36px "Bricolage Grotesque",sans-serif}
+.cta2{display:flex;flex-direction:column;gap:10px;max-width:420px}
+.cta2 .buy{padding:15px;border-radius:99px;font-size:16px}
+.note{font-size:13px;color:var(--mute)}
+.desc{color:var(--mute);margin:0}
+.box{border:1px solid var(--line);border-radius:16px;padding:20px}
+.box h3{font-size:18px;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px;color:var(--mute)}
+.box li{margin:4px 0}
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}
+.tbl th{width:40%;color:var(--mute);font-weight:500}
+.tbl tr:last-child th,.tbl tr:last-child td{border-bottom:0}
+.rel{padding:8px 0 48px}
+.rel h2{font-size:clamp(26px,3.4vw,38px);font-weight:800;margin-bottom:20px}
+.mbuy{display:none}
+@media (max-width:900px){.prod{grid-template-columns:1fr;gap:24px}.gal{position:static;font-size:110px}.mbuy{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:8;background:#fff;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));gap:14px;align-items:center;justify-content:space-between}.mbuy .buy{flex:1;border-radius:99px;padding:12px}body{padding-bottom:70px}}
+
+</style>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+</head>
+<body>
+<div class="ann"><div class="wrap"><span>Discover the Pure Elegance collection.</span><span>Pure Elegance</span></div></div>
+<header>
+<div class="wrap">
+<a class="logo" href="index.html"><img src="logo.webp" alt="Pure Elegance" width="330" height="146"></a>
+<nav><a href="index.html">Home</a><a href="index.html#about">About</a><a href="collection.html" id="nc">Shop</a><a href="collection.html?store=A">Amazon</a><a href="index.html#stores">TikTok</a><a href="index.html#stores">eBay</a><a href="index.html#contact">Contact</a></nav>
+<form class="search" action="collection.html"><input name="q" type="search" placeholder="Search products" aria-label="Search products" /><button aria-label="Search">Go</button></form>
+</div>
+</header>
+
+<main>
+<div class="wrap" id="pg"></div>
+</main>
+<div class="mbuy" id="mb"></div>
+<footer>
+<div class="wrap">
+<div class="fcols">
+<div><a class="logo" href="index.html"><img src="logo.webp" alt="Pure Elegance" width="330" height="146"></a><p style="margin-top:8px">Explore our Amazon products. TikTok and eBay are coming soon.</p></div>
+<div><h4>Shop</h4><a href="collection.html?store=A">Amazon</a><a href="index.html#stores">TikTok</a><a href="index.html#stores">eBay</a><a href="collection.html">All picks</a></div>
+<div><h4>Company</h4><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div>
+<div><h4>Explore</h4><a href="collection.html">Our collection</a><a href="index.html#faq">Help &amp; information</a><div style="display:flex;gap:10px">
+
+
+
+</div></div>
+</div>
+<div class="fbot"><p>© 2026 Pure Elegance. All rights reserved.</p><p>Pure Elegance</p></div>
+</div>
+</footer>
+<script src="catalog.js"></script>
+<script>
+var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+function rv(sel){document.querySelectorAll(sel).forEach(function(e,n){if(e.dataset.r)return;e.dataset.r=1;e.classList.add("rv");e.style.setProperty("--d",(n%4)*.08+"s");if(io)io.observe(e);else e.classList.add("in")})}
+(function(){var bar=document.createElement("div");bar.className="bar";document.body.appendChild(bar);var hd=document.querySelector("header");addEventListener("scroll",function(){var h=document.documentElement;bar.style.width=scrollY/Math.max(1,h.scrollHeight-innerHeight)*100+"%";hd.classList.toggle("sc",scrollY>10)},{passive:true})})();
+
+var raw=new URLSearchParams(location.search).get("id");
+var id=raw===null?12:Number(raw);
+if(!Number.isInteger(id)||id<0||id>=P.length){
+ document.title="Product not found – Pure Elegance";
+ document.getElementById("pg").innerHTML='<div class="page-head" style="padding:60px 0"><h1>Product not found</h1><p><a href="collection.html">Browse all products →</a></p></div>';
+ document.getElementById("mb").style.display="none";
+}else{
+var p=P[id],k=catOf(id),d=DETAILS[id],s=sName(p[1]);
+document.title=p[0]+" – Pure Elegance";
+document.getElementById("nc").className="on";
+var rel=P.map(function(_,i){return i}).filter(function(i){return i!==id}).sort(function(a,b){return Number(available(b))-Number(available(a))}).slice(0,4);
+var description=d?'Dense, viewable smoke for leak detection and qualitative airflow testing. Each emitter produces '+d.volume+' cubic feet of smoke over '+d.duration+' seconds.':'This item is currently out of stock. Browse our available leak detection products.';
+var details=d?'<tr><th>Brand / manufacturer</th><td>Regin / Regin HVAC</td></tr><tr><th>Model</th><td>'+d.model+'</td></tr><tr><th>Pack size</th><td>'+d.pack+' emitters</td></tr><tr><th>Duration per emitter</th><td>'+d.duration+' seconds</td></tr><tr><th>Smoke volume per emitter</th><td>'+d.volume+' cu ft</td></tr><tr><th>ASIN</th><td>'+d.asin+'</td></tr>':'';
+document.getElementById("pg").innerHTML=
+'<div class="crumbs"><a href="index.html">Home</a><span>/</span><a href="collection.html">All picks</a><span>/</span><a href="collection.html?cat='+k+'">'+CN[k]+'</a></div>'+
+'<div class="prod"><div class="gal" style="background:'+p[4]+'"><span class="tag '+p[1]+'">'+s+'</span>'+p[3]+'<img src="'+I[id]+'" alt="'+esc(p[0])+'" onerror="this.remove()"></div><div class="info"><h1>'+esc(p[0])+'</h1>'+stock(id)+'<div class="big">$'+p[2].toFixed(2)+'</div><p class="desc">'+description+'</p><div class="cta2">'+purchase(id,true)+'<span class="note">'+(d?'Reference price from the supplied listing. Online checkout is not currently available.':'Purchasing is unavailable for this item.')+'</span></div>'+
+(d?'<div class="box"><h3>Product information</h3><ul><li>'+d.pack+' emitters per pack.</li><li>For leak detection and qualitative airflow testing.</li><li>Two-year shelf life when stored in a cool, dry location.</li></ul></div>':'')+
+'<div class="box" id="product-details"><h3>Details</h3><table class="tbl">'+details+'<tr><th>Store</th><td>'+s+'</td></tr><tr><th>Category</th><td>'+CN[k]+'</td></tr><tr><th>Availability</th><td>'+(d?'In stock':'Out of stock')+'</td></tr></table></div><a href="collection.html">← Continue browsing</a></div></div><section class="rel"><h2>You may also like</h2><div class="grid">'+rel.map(card).join('')+'</div></section>';
+document.getElementById("mb").innerHTML='<span class="price">$'+p[2].toFixed(2)+'</span>'+purchase(id,true);
+rv('.card');
+}
+</script><script src="motion.js"></script>
+</body></html>
