@@ -1,0 +1,9 @@
+<!doctype html><html <?php language_attributes(); ?>><head><meta charset="<?php bloginfo('charset'); ?>"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><?php wp_head(); ?></head><body <?php body_class(); ?>><?php wp_body_open(); ?>
+<div class="ann"><div class="wrap"><span>Free to browse. Checkout happens on Amazon or Walmart.</span><span>+1 (306) 222-9308</span></div></div>
+<header>
+<div class="wrap">
+<a class="logo" href="<?php echo esc_url(home_url('/')); ?>"><?php if (has_custom_logo()) { echo wp_get_attachment_image(get_theme_mod("custom_logo"), "full", false, array("alt"=>get_bloginfo("name"))); } else { ?><img src="<?php echo esc_url(get_theme_file_uri('assets/logo.png')); ?>" alt="Explore World Shop" /><?php } ?></a>
+<button class="ews-menu" type="button" aria-expanded="false" aria-controls="ews-nav">Menu</button><nav id="ews-nav"><a href="<?php echo esc_url(home_url('/')); ?>">Home</a><a href="<?php echo esc_url(home_url('/#about')); ?>">About</a><a href="<?php echo esc_url(ews_collection()); ?>" <?php if (is_post_type_archive("ews_product") || is_tax("ews_category")) echo 'class="on"'; ?>>Shop</a><a href="<?php echo esc_url(ews_collection(array('store'=>'A'))); ?>">Amazon</a><a href="<?php echo esc_url(ews_collection(array('store'=>'W'))); ?>">Walmart</a><a href="<?php echo esc_url(home_url('/#contact')); ?>">Contact</a></nav>
+<form class="search" action="<?php echo esc_url(home_url('/')); ?>"><input type="hidden" name="post_type" value="ews_product"><input name="q" value="<?php echo esc_attr(ews_param('q')); ?>" type="search" placeholder="Search products" aria-label="Search products" /><button aria-label="Search">Go</button></form>
+</div>
+</header>
