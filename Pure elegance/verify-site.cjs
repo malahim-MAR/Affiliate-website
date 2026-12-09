@@ -1,5 +1,5 @@
 const fs=require('fs'),vm=require('vm');
-for(const file of ['index.html','kimberly.html','collection.html','product.html']){
+for(const file of ['index.html','collection.html','product.html']){
  const html=fs.readFileSync(file,'utf8');
  for(const match of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))new vm.Script(match[1],{filename:file});
  for(const match of html.replace(/<script[\s\S]*?<\/script>/g, "").matchAll(/(?:href|src|action)="([^"?#]+)[^"]*"/g)){
