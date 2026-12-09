@@ -27,7 +27,7 @@
     "emoji": "🎨",
     "color": "#e9d8ff",
     "url": "https://www.walmart.com/ip/2-Pack-Art-101-Color-and-Doodle-Art-Coloring-Set-with-27-Pieces-for-Child-Ages-8/17592906493",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Glittery-Holographic-Colour-and-Doodle-Art-Set.webp",
+    "image": "https://images.unsplash.com/photo-1661732017116-60d4a28d2a2d?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Kids"
     ],
@@ -35,7 +35,9 @@
     "description": "Fun picks for kids. View the retailer listing for current product information.",
     "excerpt": "Fun picks for kids.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Art and school supplies",
+    "image_source": "https://unsplash.com/photos/6CgtAUsFcUI"
   },
   {
     "title": "California Dieter Drink Extra Strength Tea",
@@ -44,7 +46,7 @@
     "emoji": "🍵",
     "color": "#d5f0d2",
     "url": "https://www.amazon.com/dp/B003RAL8DS",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/California-Herbal-Tea-Box-with-Tea-Bags.webp",
+    "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Tea"
     ],
@@ -52,7 +54,9 @@
     "description": "Loose-leaf and bagged teas for everyday sipping. View the retailer listing for current product information.",
     "excerpt": "Loose-leaf and bagged teas for everyday sipping.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Tea and herbs",
+    "image_source": "https://unsplash.com/photos/mRaNok_Ld6s"
   },
   {
     "title": "Spidey Amazing Friends Kids 2-Piece Twin Reversible Set",
@@ -61,7 +65,7 @@
     "emoji": "🕷️",
     "color": "#ffd6d6",
     "url": "https://www.walmart.com/ip/Spidey-Amazing-Friends-Kids-2-Piece-Twin-Full-Reversible-Comforter-Set-Microfiber-Red-Marvel/19323622131",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Spidey-Amazing-Friends-Kids-2-Piece-Twin-Reversible.webp",
+    "image": "https://images.unsplash.com/photo-1698746158409-31df3573756f?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Kids"
     ],
@@ -69,7 +73,9 @@
     "description": "Fun picks for kids. View the retailer listing for current product information.",
     "excerpt": "Fun picks for kids.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Bedding and pillows",
+    "image_source": "https://unsplash.com/photos/AHAg7pUBaGA"
   },
   {
     "title": "Stauffer’s Whales Cheddar Crackers, 2 Pack",
@@ -78,7 +84,7 @@
     "emoji": "🧀",
     "color": "#ffe9b8",
     "url": "https://www.walmart.com/ip/2-Pack-Stauffer-s-Stauffer-s-Whales-Cheddar-Cheese-Crackers-16-oz/14853121296",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Sun-Maid-Whales-Cheddar-Cracker-Boxes.webp",
+    "image": "https://images.unsplash.com/photo-1677735299766-fadfc916086f?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Snacks & kitchen"
     ],
@@ -86,7 +92,9 @@
     "description": "Snacks and kitchen staples. View the retailer listing for current product information.",
     "excerpt": "Snacks and kitchen staples.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Packaged snacks",
+    "image_source": "https://unsplash.com/photos/mKb4DFZgNrA"
   },
   {
     "title": "Organic Miswak Whitening Toothpaste, Pack of 6",
@@ -95,7 +103,7 @@
     "emoji": "🪥",
     "color": "#d3ecf7",
     "url": "https://www.amazon.com/dp/B08F3XW6SG",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Miswak-Essential-Toothpaste-Product-Set.webp",
+    "image": "https://images.unsplash.com/photo-1695073623266-7cec9986c652?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Personal care"
     ],
@@ -103,7 +111,9 @@
     "description": "Everyday personal care picks. View the retailer listing for current product information.",
     "excerpt": "Everyday personal care picks.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Toothbrush and toothpaste",
+    "image_source": "https://unsplash.com/photos/NwKeU9ZFgPg"
   },
   {
     "title": "Moringa Herbal Toothpaste, Fluoride-Free 200g",
@@ -112,7 +122,7 @@
     "emoji": "🌿",
     "color": "#d9efd0",
     "url": "https://www.amazon.com/dp/B08FYQM4HJ",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Moringa-Herbal-Toothpaste-Packaging-Set.webp",
+    "image": "https://images.unsplash.com/photo-1695073623266-7cec9986c652?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Personal care"
     ],
@@ -120,7 +130,9 @@
     "description": "Everyday personal care picks. View the retailer listing for current product information.",
     "excerpt": "Everyday personal care picks.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Toothbrush and toothpaste",
+    "image_source": "https://unsplash.com/photos/NwKeU9ZFgPg"
   },
   {
     "title": "Sencha Green Tea Loose Leaf 16oz, Davidson’s",
@@ -129,7 +141,7 @@
     "emoji": "🫖",
     "color": "#e2efc9",
     "url": "https://www.amazon.com/dp/B000SAPX8G",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Davidsons-Organics-Sencha-Tea-Pouch-1.webp",
+    "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Tea"
     ],
@@ -137,7 +149,9 @@
     "description": "Davidson’s bulk sencha: a bright, grassy everyday green tea. 16oz bulk bag, loose leaf.",
     "excerpt": "Davidson’s bulk sencha: a bright, grassy everyday green tea.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Tea and herbs",
+    "image_source": "https://unsplash.com/photos/mRaNok_Ld6s"
   },
   {
     "title": "Organic Black Seed Toothpaste, Fluoride-Free 3-Pack",
@@ -146,7 +160,7 @@
     "emoji": "🦷",
     "color": "#dfe3ea",
     "url": "https://www.amazon.com/dp/B0886CHWPM",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Black-Seed-Toothpaste-Promotional-Stack.webp",
+    "image": "https://images.unsplash.com/photo-1695073623266-7cec9986c652?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Personal care"
     ],
@@ -154,7 +168,9 @@
     "description": "Everyday personal care picks. View the retailer listing for current product information.",
     "excerpt": "Everyday personal care picks.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Toothbrush and toothpaste",
+    "image_source": "https://unsplash.com/photos/NwKeU9ZFgPg"
   },
   {
     "title": "IMUSA Jumbo Plastic Empanada Maker, Black",
@@ -163,7 +179,7 @@
     "emoji": "🥟",
     "color": "#e7e2dc",
     "url": "https://www.walmart.com/ip/Imusa-Black-Plastic-Empanada-Press-Mold-for-Empanadas-or-Dumplings/24612780",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Black-IMUSA-Empanada-Press.webp",
+    "image": "https://images.unsplash.com/photo-1676955757360-f9a02bab557d?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Home",
       "Snacks & kitchen"
@@ -172,7 +188,9 @@
     "description": "Practical picks for around the house. View the retailer listing for current product information.",
     "excerpt": "Practical picks for around the house.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Dumplings in a cooking pan",
+    "image_source": "https://unsplash.com/photos/JcdW63PqZRU"
   },
   {
     "title": "Sterilite Stackable 6 Qt Storage Box",
@@ -181,7 +199,7 @@
     "emoji": "📦",
     "color": "#d6e4f7",
     "url": "https://www.walmart.com/ip/Sterilite-Stackable-6-Qt-Storage-Box-Container-for-Organization-Clear-Marine-Blue-Lid-5-Pack/268855381",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Clear-Storage-Bin-with-Navy-Lid.webp",
+    "image": "https://images.unsplash.com/photo-1776219189056-15335575f274?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Home"
     ],
@@ -189,7 +207,9 @@
     "description": "Practical picks for around the house. View the retailer listing for current product information.",
     "excerpt": "Practical picks for around the house.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Kitchen storage containers",
+    "image_source": "https://unsplash.com/photos/HDJ1HjKSu_U"
   },
   {
     "title": "Carpet Fresh No Vacuum Freshener, Apple Cinnamon",
@@ -198,7 +218,7 @@
     "emoji": "🍎",
     "color": "#ffd9cc",
     "url": "https://www.walmart.com/ip/Carpet-Fresh-280174-No-Vacuum-Freshener-and-Deodorizer-Spray-Apple-Cinnamon/21012158",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Carpet-Fresh-Apple-Cinnamon-Aerosol-Can.webp",
+    "image": "https://images.unsplash.com/photo-1550963295-019d8a8a61c5?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Home"
     ],
@@ -206,7 +226,9 @@
     "description": "Practical picks for around the house. View the retailer listing for current product information.",
     "excerpt": "Practical picks for around the house.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Cleaning spray bottle",
+    "image_source": "https://unsplash.com/photos/9gzU1mtTzWM"
   },
   {
     "title": "Carpet Fresh Quick Dry Foam Spray, 10 Oz",
@@ -215,7 +237,7 @@
     "emoji": "🧼",
     "color": "#cfeee8",
     "url": "https://www.walmart.com/ip/Carpet-Fresh-Quick-Dry-Foam-Spray-with-Fresh-Scent-Fragrance-10-Oz/209681521",
-    "image": "https://daltonenterprise.livecloud360.com/wp-content/uploads/2026/10/Carpet-Fresh-Odor-Eliminator-Can.webp",
+    "image": "https://images.unsplash.com/photo-1550963295-019d8a8a61c5?auto=format&fit=crop&w=800&q=80",
     "categories": [
       "Home"
     ],
@@ -223,6 +245,8 @@
     "description": "Practical picks for around the house. View the retailer listing for current product information.",
     "excerpt": "Practical picks for around the house.",
     "in_stock": false,
-    "demo": true
+    "demo": true,
+    "image_alt": "Generic image: Cleaning spray bottle",
+    "image_source": "https://unsplash.com/photos/9gzU1mtTzWM"
   }
 ]

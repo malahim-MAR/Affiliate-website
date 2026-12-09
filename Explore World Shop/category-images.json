@@ -1,0 +1,37 @@
+{
+  "Home": {
+    "image": "https://images.unsplash.com/photo-1776219189056-15335575f274?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/HDJ1HjKSu_U",
+    "photographer": "James Coleman",
+    "alt": "Kitchen storage containers",
+    "license": "https://unsplash.com/license"
+  },
+  "Kids": {
+    "image": "https://images.unsplash.com/photo-1661732017116-60d4a28d2a2d?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/6CgtAUsFcUI",
+    "photographer": "Kelly Sikkema",
+    "alt": "Art and school supplies",
+    "license": "https://unsplash.com/license"
+  },
+  "Personal care": {
+    "image": "https://images.unsplash.com/photo-1695073623266-7cec9986c652?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/NwKeU9ZFgPg",
+    "photographer": "Sanju Pandita",
+    "alt": "Toothbrush and toothpaste",
+    "license": "https://unsplash.com/license"
+  },
+  "Snacks & kitchen": {
+    "image": "https://images.unsplash.com/photo-1677735299766-fadfc916086f?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/mKb4DFZgNrA",
+    "photographer": "THE ORGANIC CRAVE",
+    "alt": "Packaged snacks",
+    "license": "https://unsplash.com/license"
+  },
+  "Tea": {
+    "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/mRaNok_Ld6s",
+    "photographer": "Lisa Hobbs",
+    "alt": "Tea and herbs",
+    "license": "https://unsplash.com/license"
+  }
+}

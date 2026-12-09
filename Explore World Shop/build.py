@@ -12,6 +12,7 @@ import shutil
 ROOT = Path(__file__).resolve().parent
 THEME = ROOT / 'explore-world-shop-v1.1.0' / 'explore-world-shop'
 PRODUCTS = json.loads((ROOT / 'products.json').read_text(encoding='utf-8'))
+CATEGORY_IMAGES = json.loads((ROOT / 'category-images.json').read_text(encoding='utf-8'))
 
 
 def slug(value):
@@ -39,7 +40,8 @@ def store(p):
 
 
 def picture(p):
-    return f'{p["emoji"]}<img src="{esc(p["image"])}" alt="{esc(p["title"])}" loading="lazy" onerror="this.hidden=true">'
+    image_class = "generic-photo" if p.get("demo") else "product-photo"
+    return f'{p["emoji"]}<img class="{image_class}" src="{esc(p["image"])}" alt="{esc(p.get("image_alt", p["title"]))}" loading="lazy" onerror="this.hidden=true">'
 
 
 def availability(p):
@@ -81,8 +83,11 @@ def header(layout, title):
     template = re.sub(r'<\?php if \(is_post_type_archive.*?\?>', 'class="on"' if layout == 'collection' else '', template)
     template = common(template).replace('action="index.html"', 'action="collection.html"')
     template = template.replace('<input type="hidden" name="post_type" value="ews_product">', '')
+    template = template.replace('>Menu</button>', ' aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>')
+    template = template.replace('<nav id="ews-nav">', '<nav id="ews-nav" aria-label="Main navigation"><div class="drawer-heading"><span>Explore World Shop</span><button class="drawer-close" type="button" aria-label="Close menu" data-close-drawer>&times;</button></div>')
+    template = template.replace('</nav>', '<form class="drawer-search" action="collection.html"><input name="q" type="search" placeholder="Search products" aria-label="Search products"><button>Go</button></form><div class="drawer-contact"><a href="mailto:info@exploreworldshop.com">info@exploreworldshop.com</a><p>+0 (000) 000-0000</p></div></nav>')
     return f'''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>{esc(title)} | Explore World Shop</title><meta name="description" content="Curated Amazon and Walmart products in one place. Browse our picks and check out with your trusted retailer."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="assets/{layout}.css"><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head><body>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>{esc(title)} | Explore World Shop</title><meta name="description" content="Curated Amazon and Walmart products in one place. Browse our picks and check out with your trusted retailer."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="assets/{layout}.css"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/responsive.css"><script src="assets/site.js" defer></script><script src="assets/drawers.js" defer></script></head><body>
 ''' + template
 
 
@@ -92,6 +97,9 @@ def footer():
 
 def write_page(path, content, layout, title):
     page = header(layout, title) + content + footer()
+    page = page.replace('info@daltonenterprise.livecloud360.com', 'info@exploreworldshop.com')
+    page = re.sub(r'\+1 \(306\)\s*222-9308', '+0 (000) 000-0000', page)
+    page = page.replace('</body>', '<button id="drawer-overlay" class="drawer-overlay" aria-label="Close sidebar" type="button" data-close-drawer hidden></button></body>')
     depth = len(Path(path).parts) - 1
     if depth:
         page = re.sub(r'(href|src|action)="(?!https?:|mailto:|tel:|#)([^"]+)"', lambda m: f'{m[1]}="{"../" * depth}{m[2]}"', page)
@@ -104,7 +112,7 @@ def write_page(path, content, layout, title):
 
 def home():
     page = read('front-page.php')
-    cats = ''.join(f'<a class="cat ews-cat" href="collection.html?ews_cat={slug(c)}"><span><img src="{esc(next(p["image"] for p in PRODUCTS if c in p["categories"]))}" alt="" loading="lazy"></span>{esc(c)}</a>' for c in CATEGORIES)
+    cats = ''.join(f'<a class="cat ews-cat" href="collection.html?ews_cat={slug(c)}"><span><img src="{esc(CATEGORY_IMAGES[c]["image"])}" alt="" loading="lazy"></span>{esc(c)}</a>' for c in CATEGORIES)
     page = re.sub(r'<div class="cats">.*?</div>', '<div class="cats">' + cats + '</div>', page, count=1, flags=re.S)
     page = re.sub(r'(<div class="grid" id="grid">).*?(</div>)', lambda m: m[1] + CARDS + m[2], page, count=1, flags=re.S)
     p = next(p for p in PRODUCTS if p['featured'])
@@ -115,6 +123,9 @@ def home():
 
 def collection(category=''):
     page = read('archive-ews_product.php')
+    page = page.replace('<aside class="side" id="side">', '<aside class="side" id="side" aria-label="Product filters"><div class="drawer-heading"><h2>Filters</h2><button class="drawer-close" aria-label="Close filters" type="button" data-close-drawer>&times;</button></div>')
+    page = page.replace('</aside>', '<button class="filter-done" type="button" data-close-drawer>Show results</button></aside>')
+    page = page.replace('id="fb" type="button"', 'id="fb" type="button" aria-controls="side" aria-expanded="false"')
     page = re.sub(r'<\?php echo esc_attr\(is_tax.*?\?>', slug(category), page, count=1)
     categories = ''.join(f'<label class="opt"><input type="radio" name="c" value="{slug(c)}"> {esc(c)}<em>{sum(c in p["categories"] for p in PRODUCTS)}</em></label>' for c in CATEGORIES)
     page = re.sub(r'<\?php foreach\(ews_categories\(\).*?<\?php } \?>', lambda _: categories, page, count=1, flags=re.S)
@@ -154,6 +165,9 @@ def main():
         out.write('\n.stock{display:block;font-size:13px;font-weight:700}.stock.out{color:#7a807d}.stock.available{color:#267444}.buy.unavailable{border:0;font-family:inherit;width:100%;cursor:not-allowed;box-shadow:none}.buy.A.unavailable{background:#f9dfbd;color:#806b50}.buy.W.unavailable{background:#d4e5f5;color:#60778d}.buy.unavailable:hover{filter:none;transform:none}\n')
     with (assets / 'site.js').open('a', encoding='utf-8') as out:
         out.write('\n// Restore the submitted search term in static-page search fields.\ndocument.querySelectorAll("input[name=q]").forEach(input=>{input.value=new URLSearchParams(location.search).get("q")||"";});\n')
+    site = (assets / 'site.js').read_text(encoding='utf-8')
+    site = site.replace("if(menu&&nav)menu.addEventListener('click',()=>{let open=nav.classList.toggle('ews-open');menu.setAttribute('aria-expanded',String(open));});", '')
+    (assets / 'site.js').write_text(site, encoding='utf-8')
     write_page('index.html', home(), 'home', 'Everyday finds worth buying')
     write_page('collection.html', collection(), 'collection', 'All picks')
     for p in PRODUCTS:

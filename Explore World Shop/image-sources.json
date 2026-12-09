@@ -1,0 +1,58 @@
+{
+  "art": {
+    "image": "https://images.unsplash.com/photo-1661732017116-60d4a28d2a2d?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/6CgtAUsFcUI",
+    "photographer": "Kelly Sikkema",
+    "alt": "Art and school supplies",
+    "license": "https://unsplash.com/license"
+  },
+  "bedding": {
+    "image": "https://images.unsplash.com/photo-1698746158409-31df3573756f?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/AHAg7pUBaGA",
+    "photographer": "byMATTER MADE BETTER",
+    "alt": "Bedding and pillows",
+    "license": "https://unsplash.com/license"
+  },
+  "cleaning": {
+    "image": "https://images.unsplash.com/photo-1550963295-019d8a8a61c5?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/9gzU1mtTzWM",
+    "photographer": "Crystal Chabot",
+    "alt": "Cleaning spray bottle",
+    "license": "https://unsplash.com/license"
+  },
+  "storage": {
+    "image": "https://images.unsplash.com/photo-1776219189056-15335575f274?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/HDJ1HjKSu_U",
+    "photographer": "James Coleman",
+    "alt": "Kitchen storage containers",
+    "license": "https://unsplash.com/license"
+  },
+  "tea": {
+    "image": "https://images.unsplash.com/photo-1514733670139-4d87a1941d55?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/mRaNok_Ld6s",
+    "photographer": "Lisa Hobbs",
+    "alt": "Tea and herbs",
+    "license": "https://unsplash.com/license"
+  },
+  "kitchen": {
+    "image": "https://images.unsplash.com/photo-1676955757360-f9a02bab557d?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/JcdW63PqZRU",
+    "photographer": "Jason Leung",
+    "alt": "Dumplings in a cooking pan",
+    "license": "https://unsplash.com/license"
+  },
+  "snacks": {
+    "image": "https://images.unsplash.com/photo-1677735299766-fadfc916086f?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/mKb4DFZgNrA",
+    "photographer": "THE ORGANIC CRAVE",
+    "alt": "Packaged snacks",
+    "license": "https://unsplash.com/license"
+  },
+  "care": {
+    "image": "https://images.unsplash.com/photo-1695073623266-7cec9986c652?auto=format&fit=crop&w=800&q=80",
+    "source": "https://unsplash.com/photos/NwKeU9ZFgPg",
+    "photographer": "Sanju Pandita",
+    "alt": "Toothbrush and toothpaste",
+    "license": "https://unsplash.com/license"
+  }
+}
