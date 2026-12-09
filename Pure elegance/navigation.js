@@ -24,6 +24,34 @@
   document.body.appendChild(dialog);
   document.documentElement.classList.add('has-mobile-menu');
   const breakpoint = window.matchMedia('(max-width: 1200px)');
+  const search = header.querySelector('.search');
+  const searchHome = document.createComment('Desktop search position');
+  if (search) search.before(searchHome);
+  const searchSlot = document.createElement('div');
+  searchSlot.className = 'menu-search';
+  dialog.insertBefore(searchSlot, nav);
+  // The homepage uses live search in a label; give it a submit action in the menu.
+  let mobileSearch = search;
+  if (search && search.tagName !== 'FORM') {
+    mobileSearch = document.createElement('form');
+    mobileSearch.action = 'collection.html';
+    search.querySelector('input').name = 'q';
+    const submit = document.createElement('button');
+    submit.type = 'submit';
+    submit.textContent = 'Search';
+    mobileSearch.appendChild(submit);
+  }
+  function placeSearch() {
+    if (!search) return;
+    if (breakpoint.matches) {
+      if (mobileSearch !== search) mobileSearch.prepend(search);
+      searchSlot.appendChild(mobileSearch);
+    } else {
+      searchHome.after(search);
+      if (mobileSearch !== search) mobileSearch.remove();
+    }
+  }
+  placeSearch();
 
   function close() { if (dialog.open) dialog.close(); }
   toggle.addEventListener('click', () => {
@@ -34,7 +62,7 @@
   dialog.querySelector('.menu-close').addEventListener('click', close);
   dialog.addEventListener('keydown', event => {
     if (event.key !== 'Tab') return;
-    const items = Array.from(dialog.querySelectorAll('button, a[href]'));
+    const items = Array.from(dialog.querySelectorAll('button, a[href], input'));
     const first = items[0];
     const last = items[items.length - 1];
     if (event.shiftKey && document.activeElement === first) {
@@ -57,5 +85,8 @@
     document.documentElement.classList.remove('menu-open');
     if (breakpoint.matches) toggle.focus();
   });
-  breakpoint.addEventListener('change', event => { if (!event.matches) close(); });
+  breakpoint.addEventListener('change', event => {
+    if (!event.matches) close();
+    placeSearch();
+  });
 })();
