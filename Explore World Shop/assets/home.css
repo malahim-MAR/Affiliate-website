@@ -464,13 +464,18 @@
       .cat span {
         display: grid;
         place-items: center;
-        height: 110px;
+        height: 160px;
         margin-bottom: 10px;
         border-radius: 10px;
         background: var(--hl);
         overflow: hidden;
         font-size: 40px;
         position: relative;
+      }
+      .cat span img {
+        object-fit: cover !important;
+        padding: 0px !important;
+
       }
       .cat span img,
       .pic img {
