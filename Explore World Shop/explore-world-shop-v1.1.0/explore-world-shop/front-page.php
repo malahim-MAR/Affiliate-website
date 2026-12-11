@@ -157,7 +157,7 @@
             <details>
               <summary>How do I contact you?</summary>
               <p>
-                Email info@daltonenterprise.livecloud360.com or call +1 (306)
+                Email rwt923@gmail.com or call +1 (306)
                 222-9308.
               </p>
             </details>
@@ -171,7 +171,7 @@
               <h2>Stay in touch</h2>
               <p>Contact us to ask about new product picks.</p>
             </div>
-            <a class="ews-detail" href="mailto:info@daltonenterprise.livecloud360.com?subject=Product%20updates">Email us for updates</a>
+            <a class="ews-detail" href="mailto:rwt923@gmail.com?subject=Product%20updates">Email us for updates</a>
           </div>
         </div>
       </section>

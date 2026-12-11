@@ -85,7 +85,7 @@ def header(layout, title):
     template = template.replace('<input type="hidden" name="post_type" value="ews_product">', '')
     template = template.replace('>Menu</button>', ' aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>')
     template = template.replace('<nav id="ews-nav">', '<nav id="ews-nav" aria-label="Main navigation"><div class="drawer-heading"><span>Explore World Shop</span><button class="drawer-close" type="button" aria-label="Close menu" data-close-drawer>&times;</button></div>')
-    template = template.replace('</nav>', '<form class="drawer-search" action="collection.html"><input name="q" type="search" placeholder="Search products" aria-label="Search products"><button>Go</button></form><div class="drawer-contact"><a href="mailto:info@exploreworldshop.com">info@exploreworldshop.com</a><p>+0 (000) 000-0000</p></div></nav>')
+    template = template.replace('</nav>', '<form class="drawer-search" action="collection.html"><input name="q" type="search" placeholder="Search products" aria-label="Search products"><button>Go</button></form><div class="drawer-contact"><a href="mailto:rwt923@gmail.com">rwt923@gmail.com</a><p>+0 (000) 000-0000</p></div></nav>')
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>{esc(title)} | Explore World Shop</title><meta name="description" content="Curated Amazon and Walmart products in one place. Browse our picks and check out with your trusted retailer."><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap"><link rel="stylesheet" href="assets/{layout}.css"><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/responsive.css"><script src="assets/site.js" defer></script><script src="assets/drawers.js" defer></script></head><body>
 ''' + template
@@ -97,7 +97,7 @@ def footer():
 
 def write_page(path, content, layout, title):
     page = header(layout, title) + content + footer()
-    page = page.replace('info@daltonenterprise.livecloud360.com', 'info@exploreworldshop.com')
+    page = page.replace('info@daltonenterprise.livecloud360.com', 'rwt923@gmail.com')
     page = re.sub(r'\+1 \(306\)\s*222-9308', '+0 (000) 000-0000', page)
     page = page.replace('</body>', '<button id="drawer-overlay" class="drawer-overlay" aria-label="Close sidebar" type="button" data-close-drawer hidden></button></body>')
     depth = len(Path(path).parts) - 1
