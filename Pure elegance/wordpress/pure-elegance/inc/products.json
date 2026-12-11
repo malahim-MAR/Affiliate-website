@@ -1,0 +1,213 @@
+[
+  {
+    "title": "Color and Doodle Art Set, 2 Pack (27 Pieces)",
+    "store": "W",
+    "price": 29.75,
+    "emoji": "🎨",
+    "color": "#e9d8ff",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "kids": "Kids"
+    }
+  },
+  {
+    "title": "California Dieter Drink Extra Strength Tea",
+    "store": "A",
+    "price": 11.4,
+    "emoji": "🍵",
+    "color": "#d5f0d2",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "tea": "Tea"
+    }
+  },
+  {
+    "title": "Spidey Amazing Friends Kids 2-Piece Twin Reversible Set",
+    "store": "W",
+    "price": 144,
+    "emoji": "🕷️",
+    "color": "#ffd6d6",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "kids": "Kids"
+    }
+  },
+  {
+    "title": "Stauffer’s Whales Cheddar Crackers, 2 Pack",
+    "store": "W",
+    "price": 22.58,
+    "emoji": "🧀",
+    "color": "#ffe9b8",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "pantry": "Snacks & kitchen"
+    }
+  },
+  {
+    "title": "Organic Miswak Whitening Toothpaste, Pack of 6",
+    "store": "A",
+    "price": 19.85,
+    "emoji": "🪥",
+    "color": "#d3ecf7",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "care": "Personal care"
+    }
+  },
+  {
+    "title": "Moringa Herbal Toothpaste, Fluoride-Free 200g",
+    "store": "A",
+    "price": 6.5,
+    "emoji": "🌿",
+    "color": "#d9efd0",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "care": "Personal care"
+    }
+  },
+  {
+    "title": "Sencha Green Tea Loose Leaf 16oz, Davidson’s",
+    "store": "A",
+    "price": 33,
+    "emoji": "🫖",
+    "color": "#e2efc9",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "tea": "Tea"
+    }
+  },
+  {
+    "title": "Organic Black Seed Toothpaste, Fluoride-Free 3-Pack",
+    "store": "A",
+    "price": 14.84,
+    "emoji": "🦷",
+    "color": "#dfe3ea",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "care": "Personal care"
+    }
+  },
+  {
+    "title": "IMUSA Jumbo Plastic Empanada Maker, Black",
+    "store": "W",
+    "price": 10.35,
+    "emoji": "🥟",
+    "color": "#e7e2dc",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "home": "Home",
+      "pantry": "Snacks & kitchen"
+    }
+  },
+  {
+    "title": "Sterilite Stackable 6 Qt Storage Box",
+    "store": "W",
+    "price": 19.5,
+    "emoji": "📦",
+    "color": "#d6e4f7",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "home": "Home"
+    }
+  },
+  {
+    "title": "Carpet Fresh No Vacuum Freshener, Apple Cinnamon",
+    "store": "W",
+    "price": 11.79,
+    "emoji": "🍎",
+    "color": "#ffd9cc",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "home": "Home"
+    }
+  },
+  {
+    "title": "Carpet Fresh Quick Dry Foam Spray, 10 Oz",
+    "store": "W",
+    "price": 139.99,
+    "emoji": "🧼",
+    "color": "#cfeee8",
+    "image": "assets/product-unavailable.svg",
+    "url": "",
+    "stock": "out",
+    "featured": "",
+    "description": "<p>This item is currently out of stock.</p>",
+    "categories": {
+      "home": "Home"
+    }
+  },
+  {
+    "title": "Regin S103 Smoke Emitters, 10-Pack",
+    "store": "A",
+    "price": 29.99,
+    "emoji": "",
+    "color": "#f4f7f5",
+    "image": "assets/regin-s103.svg",
+    "url": "",
+    "stock": "in",
+    "featured": "1",
+    "description": "<p>Dense, viewable smoke for leak detection and qualitative airflow testing.</p><ul><li>Model: S103</li><li>Pack size: 10</li><li>Duration: 90 seconds</li><li>Smoke volume: 600 cu ft</li><li>ASIN: B082FZXBW8</li></ul>",
+    "categories": {
+      "tools": "Leak detection"
+    }
+  },
+  {
+    "title": "Regin S104 Smoke Emitters, 5-Pack",
+    "store": "A",
+    "price": 29.99,
+    "emoji": "",
+    "color": "#f4f7f5",
+    "image": "assets/regin-s104.svg",
+    "url": "",
+    "stock": "in",
+    "featured": "1",
+    "description": "<p>Dense, viewable smoke for leak detection and qualitative airflow testing.</p><ul><li>Model: S104</li><li>Pack size: 5</li><li>Duration: 180 seconds</li><li>Smoke volume: 1,200 cu ft</li><li>ASIN: B0086WZJ4Q</li></ul>",
+    "categories": {
+      "tools": "Leak detection"
+    }
+  }
+]

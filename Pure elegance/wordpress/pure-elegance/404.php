@@ -1,0 +1,1 @@
+<?php get_header(); ?><main class="wrap pe-content"><h1>Page not found</h1><p><a href="<?php echo esc_url(ews_collection()); ?>">Explore our collection →</a></p></main><?php get_footer(); ?>

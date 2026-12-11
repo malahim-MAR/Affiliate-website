@@ -1,0 +1,33 @@
+Pure Elegance WordPress theme — verified 12 December 2026
+
+Deliverable: pure-elegance.zip (single pure-elegance/ theme directory).
+Original HTML design files and supplied reference ZIP were not modified.
+
+Passed:
+- PHP syntax for every theme PHP file; syntax for every theme JavaScript file.
+- All literal theme file references resolve; ZIP integrity and required files.
+- Activation in an isolated WordPress 7.2 / PHP 8.2 / SQLite installation.
+- Setup creates pages and imports 14 products; repeating setup creates no duplicates.
+- Products editor saves retailer, price and affiliate URL; changes reach storefront.
+- Affiliate links include sponsored/nofollow/noopener attributes.
+- Missing affiliate links show details only; stock and prices render from WordPress.
+- Home category filtering, collection filtering, clear filters and price sorting.
+- A new price above $150 remains visible at the default Any price setting.
+- About, Contact, FAQ, product details and related products render.
+- Mobile navigation and filter drawer; no horizontal overflow at 390px on tested pages.
+- No browser JavaScript errors; collection images load.
+- Desktop homepage and mobile collection screenshots visually inspected.
+- Contact handler accepts valid submission with mail intercepted locally; invalid nonce returns 403.
+- Pretty permalinks for collection, product, About and category archive return 200.
+- No theme PHP errors in the local WordPress debug log.
+
+Host-specific checks remaining:
+- Upload and activate ZIP on your actual WordPress host.
+- Configure and verify outbound mail delivery; no real email was sent during testing.
+- Add your affiliate URLs and review prices and stock before launch.
+- Social profile links and a newsletter provider were not supplied and remain unconnected.
+
+Instructions: pure-elegance/README.txt.
+Source: pure-elegance/.
+Browser regression checks: ../tools/verify-wordpress.cjs and verify-contact.cjs.
+These scripts target the isolated local test installation, not a production site.
